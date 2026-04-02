@@ -118,6 +118,25 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  ::selection {
+    @apply bg-primary/20 text-primary;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-muted/30;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/20 rounded-full border-4 border-transparent bg-clip-content hover:bg-muted-foreground/40 transition-colors;
+  }
+
   * {
     @apply border-border outline-ring/50;
   }
