@@ -37,7 +37,7 @@ export default async function Home() {
       {/* Hero Section */}
       <section className="relative h-[85vh] w-full overflow-hidden">
         <Image
-          src="/hero-banner.png"
+          src="/hero-banner.jpg"
           alt="Hero Banner"
           fill
           className="object-cover"
@@ -46,17 +46,17 @@ export default async function Home() {
         <div className="absolute inset-0 bg-black/40 flex items-center">
           <div className="container mx-auto px-4 md:px-8">
             <div className="max-w-xl text-white space-y-6 animate-in fade-in slide-in-from-left-10 duration-1000">
-              <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full uppercase tracking-widest">
-                New Arrival 2024
+              <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xl font-bold rounded-full uppercase tracking-widest">
+                New Arrival 2026
               </span>
               <h1 className="text-5xl md:text-7xl font-black leading-[1.1] tracking-tighter">
                 ELEVATE YOUR <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">
-                  DIGITAL WORLD
+                  Shopping Experience
                 </span>
               </h1>
               <p className="text-xl text-zinc-100/80 leading-relaxed font-medium">
-                Experience the nexus of design and performance with our curated collection of high-end essentials.
+                Experience the nexus of design with our curated collection of high-end clothing.
               </p>
               <div className="flex items-center gap-4 pt-4">
                 <Button size="lg" className="rounded-full px-8 text-md font-bold h-14 group">
@@ -156,7 +156,7 @@ export default async function Home() {
       <SectionReveal direction="down" className="container mx-auto px-4">
         <div className="relative h-[400px] w-full overflow-hidden rounded-3xl group">
           <Image
-            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop"
+              src="/hero-banner-2.jpg"
             alt="Promotion Banner"
             fill
             className="object-cover transition-transform duration-700 group-hover:scale-105"

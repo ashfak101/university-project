@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Skilled Forge | Premium E-commerce & Learning",
-  description: "A premium destination for high-quality education and high-end e-commerce products.",
+  title: "SherNaz | Premium E-commerce",
+  description: "A premium destination for high-quality cloathing.",
 };
 
 export default function RootLayout({

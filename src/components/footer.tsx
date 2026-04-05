@@ -9,10 +9,10 @@ const Footer = () => {
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <span className="text-xl font-bold tracking-tighter uppercase">Skilled Forge</span>
+              <span className="text-3xl font-bold tracking-tighter text-pink-500">SherNaz</span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-xs mb-6">
-              A premium destination for high-quality education and high-end e-commerce products. Experience excellence with Skilled Forge.
+              A premium destination for high-quality products. Experience excellence with SherNaz.
             </p>
             <div className="flex items-center gap-4">
               <Link href="#" className="text-muted-foreground hover:text-primary transition-colors">
@@ -87,22 +87,22 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <MapPin className="h-4 w-4" />
-                123 Industrial Ave, NY
+               Mejortila , Sylhet , Bangladesh
               </li>
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Phone className="h-4 w-4" />
-                +1 (555) 123-4567
+                0123456789
               </li>
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Mail className="h-4 w-4" />
-                support@skilledforge.com
+                support@shernaz.com
               </li>
             </ul>
           </div>
         </div>
         <div className="mt-12 border-t pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-muted-foreground">
-            &copy; {new Date().getFullYear()} Skilled Forge. All rights reserved.
+            &copy; {new Date().getFullYear()} SherNaz. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <Link href="/privacy" className="text-xs text-muted-foreground hover:text-primary transition-colors">

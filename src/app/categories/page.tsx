@@ -17,15 +17,14 @@ export default async function CategoriesPage() {
       <SectionReveal className="text-center space-y-4 max-w-2xl mx-auto">
         <h1 className="text-5xl md:text-6xl font-black tracking-tight tracking-tighter">Collections</h1>
         <p className="text-xl text-muted-foreground font-medium">
-          Whether you're looking for high-end electronics, sleek apparel, or home essentials, 
           our curated categories have everything you need.
         </p>
       </SectionReveal>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {categories.map((category: any, index: number) => (
-          <SectionReveal 
-            key={category.slug} 
+          <SectionReveal
+            key={category.slug}
             delay={index * 0.1}
             direction={index % 2 === 0 ? "left" : "right"}
           >
